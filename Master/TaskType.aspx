@@ -342,7 +342,7 @@
                                 </div>
                                 <div class="hospital-title">
                                     <h5>Welcome</h5>
-                                     <h6>Apollo Hospitals </h6><p>  Jubilee Hills , Hyderabad</p>
+                                     <h6>Care Medical Hospital</h6><p>  Al Malaz, Saudi Arabia </p>
                                 </div>
                                 <div class="left-panel-menu">
                                     <ul>
